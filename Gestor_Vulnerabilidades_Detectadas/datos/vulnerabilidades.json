@@ -1,0 +1,16 @@
+[
+    {
+        "codigo": "VUL-001",
+        "descripcion": "SQL INJECTION",
+        "categoria": "APLICACION",
+        "riesgo": 9.0,
+        "estado": "ABIERTA"
+    },
+    {
+        "codigo": "VUL-002",
+        "descripcion": "XSS",
+        "categoria": "APLICACION",
+        "riesgo": 7.0,
+        "estado": "ABIERTA"
+    }
+]
